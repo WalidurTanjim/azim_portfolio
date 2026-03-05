@@ -1,0 +1,23 @@
+[
+     {
+          "id": 1,
+          "title": "Cashify",
+          "category": "Dashboard App",
+          "description": "How do you create compelling presentation that wow your colleagues.",
+          "image": "/project.png"
+     },
+     {
+          "id": 2,
+          "title": "Task Manager",
+          "category": "Web App",
+          "description": "Manage your tasks and projects efficiently.",
+          "image": "/project.png"
+     },
+     {
+          "id": 3,
+          "title": "Ecommerce Store",
+          "category": "Full Stack",
+          "description": "Modern ecommerce platform with cart and checkout.",
+          "image": "/project.png"
+     }
+]
