@@ -7,7 +7,7 @@ import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Stats from './components/Stats'
 // import Services from './components/Services'
-import Testimonials from './components/Testimonials'
+// import Testimonials from './components/Testimonials'
 import Process from './components/Process'
 import CTA from './components/CTA'
 import Footer from './components/Footer'
@@ -21,7 +21,7 @@ function App() {
       <Projects />
       <Stats />
       {/* <Services /> */}
-      <Testimonials />
+      {/* <Testimonials /> */}
       <Process />
       <CTA />
       <Footer />
